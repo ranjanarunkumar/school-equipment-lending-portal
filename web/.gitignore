@@ -1,0 +1,39 @@
+# Backend
+app/target/
+app/.classpath
+app/.project
+app/.settings/
+*.class
+*.jar
+*.jar.original
+*.log
+
+# Frontend
+web/node_modules/
+web/build/
+web/.env.local
+web/.env.development.local
+web/.env.test.local
+web/.env.production.local
+web/npm-debug.log*
+web/yarn-debug.log*
+web/yarn-error.log*
+
+# IDE
+../.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
